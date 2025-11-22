@@ -1,0 +1,5 @@
+{
+  "name": "CRAAM Dashboard",
+  "description": "Collision Risk Assessment & Automated Maneuver System. A high-fidelity decision support system for satellite operations.",
+  "requestFramePermissions": []
+}
